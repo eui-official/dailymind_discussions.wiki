@@ -46,4 +46,4 @@ This policy is effective as of September 14, 2023.
 
 Contact Us
 
-If you have any questions or suggestions regarding our Privacy Policy, please do not hesitate to contact us at https://github.com/eui-official/dailymind_discussions.
+If you have any questions or suggestions regarding our Privacy Policy, please do not hesitate to contact us at https://github.com/eui-official/dailymind_discussions/discussions.
